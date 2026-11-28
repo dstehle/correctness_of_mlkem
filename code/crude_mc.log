@@ -1,0 +1,21 @@
+ML-KEM-512: ||r||^2 = 824, empirical variance of N_i = 2699.9, variance proxy of the proof = 4309.0
+   alpha = 0.02: max_i empirical E exp(alpha N_i) = 1.8307  <=  bound 2.3674   ok
+   alpha = 0.05: max_i empirical E exp(alpha N_i) = 88.7862  <=  bound 218.3829   ok
+   alpha = 0.08: max_i empirical E exp(alpha N_i) = 113534.7632  <=  bound 973643.0140   ok
+   Pr[|N_i| >= 80]: empirical 1.259e-01  <=  bound 9.518e-01   ok
+   Pr[|N_i| >= 120]: empirical 2.152e-02  <=  bound 3.762e-01   ok
+   Pr[|N_i| >= 160]: empirical 2.187e-03  <=  bound 1.026e-01   ok
+ML-KEM-768: ||r||^2 = 787, empirical variance of N_i = 2274.1, variance proxy of the proof = 3860.0
+   alpha = 0.02: max_i empirical E exp(alpha N_i) = 1.6635  <=  bound 2.1641   ok
+   alpha = 0.05: max_i empirical E exp(alpha N_i) = 50.0087  <=  bound 124.5865   ok
+   alpha = 0.08: max_i empirical E exp(alpha N_i) = 28565.7624  <=  bound 231422.4252   ok
+   Pr[|N_i| >= 80]: empirical 9.563e-02  <=  bound 8.730e-01   ok
+   Pr[|N_i| >= 120]: empirical 1.210e-02  <=  bound 3.098e-01   ok
+   Pr[|N_i| >= 160]: empirical 8.105e-04  <=  bound 7.259e-02   ok
+ML-KEM-1024: ||r||^2 = 1041, empirical variance of N_i = 2475.6, variance proxy of the proof = 3602.0
+   alpha = 0.02: max_i empirical E exp(alpha N_i) = 1.7302  <=  bound 2.0554   ok
+   alpha = 0.05: max_i empirical E exp(alpha N_i) = 60.9808  <=  bound 90.5135   ok
+   alpha = 0.08: max_i empirical E exp(alpha N_i) = 51731.6890  <=  bound 103366.8634   ok
+   Pr[|N_i| >= 80]: empirical 1.101e-01  <=  bound 8.230e-01   ok
+   Pr[|N_i| >= 120]: empirical 1.632e-02  <=  bound 2.712e-01   ok
+   Pr[|N_i| >= 160]: empirical 1.326e-03  <=  bound 5.735e-02   ok

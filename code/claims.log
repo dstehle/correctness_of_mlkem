@@ -1,0 +1,37 @@
+ML-KEM-512   (log2 unless stated otherwise)
+  Table 2      largest |c_dv(x)| (not in log)                                     104
+  Section 4.2  chi_10: counts over q (not in log)
+                                          -2: 128, -1: 1024, 0: 1024, 1: 1024, 2: 129
+  Section 4.2  chi_4: counts over q (not in log)
+                                                 8 at -104, 9 at 104, [16] in between
+  Section 4.2  eps^ideal / (same with D_0) (not in log)                        1.1432
+  Section 4.2  n Pr[|N^ideal + C| >= 832] (FIPS 203 value)                  -138.7749
+  Section 4.1  second largest rho_a (not in log)                             0.515379
+  Section 4.3  alpha of the grid that gives beta(T_0)                           0.145
+  Section 4.3  beta(E||r||^2) = beta(768)                                    -89.4855
+  Introduction max rho_a, kappa (not in log)                       0.794829, 0.429509
+  Introduction Pr[r has one zero slot] <= (n/2) P_1^(2k)                     -39.8035
+  Introduction sum of kappa^wt over I_S \ {0}, |S| = 1                      -143.3624
+  Introduction Pr[>= 2 zero slots] <= C(n/2, 2) P_2^(2k)                     -80.6116
+  Introduction beta(T_0), with T_0 as in Table 3                             -75.2014
+  Introduction C(n/2, 2) P_2^(2k) beta(T_0)                                 -155.8130
+  Introduction C(n/2, 3) q^(-6k) (estimate, not a bound)                    -122.0295
+ML-KEM-768   (log2 unless stated otherwise)
+  Table 2      largest |c_dv(x)| (not in log)                                     104
+  Section 4.2  chi_10: counts over q (not in log)
+                                          -2: 128, -1: 1024, 0: 1024, 1: 1024, 2: 129
+  Section 4.2  chi_4: counts over q (not in log)
+                                                 8 at -104, 9 at 104, [16] in between
+  Section 4.2  eps^ideal / (same with D_0) (not in log)                        1.1767
+  Section 4.2  n Pr[|N^ideal + C| >= 832] (FIPS 203 value)                  -164.8117
+  Section 4.1  second largest rho_a (not in log)                             0.595484
+  Section 4.3  alpha of the grid that gives beta(T_0)                           0.169
+ML-KEM-1024   (log2 unless stated otherwise)
+  Table 2      largest |c_dv(x)| (not in log)                                      52
+  Section 4.2  chi_11: counts over q (not in log)            -1: 640, 0: 2048, 1: 641
+  Section 4.2  chi_5: counts over q (not in log)
+                                                 16 at -52, 17 at 52, [32] in between
+  Section 4.2  eps^ideal / (same with D_0) (not in log)                        1.1768
+  Section 4.2  n Pr[|N^ideal + C| >= 832] (FIPS 203 value)                  -174.7610
+  Section 4.1  second largest rho_a (not in log)                             0.463123
+  Section 4.3  alpha of the grid that gives beta(T_0)                           0.182

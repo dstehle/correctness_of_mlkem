@@ -1,0 +1,12 @@
+ML-KEM-512  M=1:  || law - marginal x U ||_1 = 1.260963   <=   sum rho_a^M = 1047.174152   ok
+ML-KEM-512  M=2:  || law - marginal x U ||_1 = 0.904206   <=   sum rho_a^M = 330.184556   ok
+ML-KEM-512  M=3:  || law - marginal x U ||_1 = 0.663634   <=   sum rho_a^M = 104.575587   ok
+ML-KEM-512  M=4:  || law - marginal x U ||_1 = 0.511088   <=   sum rho_a^M = 33.455808   ok
+ML-KEM-768  M=1:  || law - marginal x U ||_1 = 1.328923   <=   sum rho_a^M = 1254.721911   ok
+ML-KEM-768  M=2:  || law - marginal x U ||_1 = 1.040095   <=   sum rho_a^M = 473.718823   ok
+ML-KEM-768  M=3:  || law - marginal x U ||_1 = 0.829074   <=   sum rho_a^M = 179.345458   ok
+ML-KEM-768  M=4:  || law - marginal x U ||_1 = 0.683453   <=   sum rho_a^M = 68.283034   ok
+ML-KEM-1024  M=1:  || law - marginal x U ||_1 = 1.065309   <=   sum rho_a^M = 1251.423923   ok
+ML-KEM-1024  M=2:  || law - marginal x U ||_1 = 0.550410   <=   sum rho_a^M = 470.745414   ok
+ML-KEM-1024  M=3:  || law - marginal x U ||_1 = 0.300623   <=   sum rho_a^M = 177.174659   ok
+ML-KEM-1024  M=4:  || law - marginal x U ||_1 = 0.176799   <=   sum rho_a^M = 66.736824   ok

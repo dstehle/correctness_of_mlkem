@@ -1,0 +1,6 @@
+ML-KEM-512: log2 eps^ideal = -146.942716318572;  with D_0 instead of D_1: -147.135837014244   [law of N^ideal: 21509 coefficients]
+ML-KEM-512: symmetric condition |N^ideal + C| >= 832 of the heuristic: log2 (n Pr) = -138.774874
+ML-KEM-768: log2 eps^ideal = -173.010081599063;  with D_0 instead of D_1: -173.244818734289   [law of N^ideal: 18437 coefficients]
+ML-KEM-768: symmetric condition |N^ideal + C| >= 832 of the heuristic: log2 (n Pr) = -164.811682
+ML-KEM-1024: log2 eps^ideal = -182.961185288550;  with D_0 instead of D_1: -183.196066039687   [law of N^ideal: 20485 coefficients]
+ML-KEM-1024: symmetric condition |N^ideal + C| >= 832 of the heuristic: log2 (n Pr) = -174.760986

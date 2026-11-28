@@ -1,0 +1,48 @@
+ML-KEM-512   (log2 unless stated otherwise)
+  eps^ideal                                      -146.942716
+  max rho_a                                      0.794828900
+  eps_0                                          -169.617288
+  P_1^(2k)                                        -46.803493
+  kappa                                          0.429508745
+  eps_1                                          -171.464975
+  theta                                                  728
+  P_2^(2k)                                        -93.600293
+  T_0                                                   1296
+  beta(T_0)                                       -75.201403
+  sum_{T > T_0} Pr[||r||^2 = T] beta(T)          -159.382999
+  eps_>=2(T_0)                                   -155.696377
+  eps                                            -155.696258   certified <= -155.69
+  fixed message, n (eps^ideal + eps)             -138.939377   certified <= -138.93
+  delta-correctness, 2 n (eps^ideal + eps)       -137.939377   certified <= -137.93
+ML-KEM-768   (log2 unless stated otherwise)
+  eps^ideal                                      -173.010082
+  max rho_a                                      0.852925358
+  eps_0                                          -176.262607
+  P_1^(2k)                                        -70.204431
+  kappa                                          0.395365304
+  eps_1                                          -209.577109
+  theta                                                  728
+  P_2^(2k)                                       -129.661291
+  T_0                                                   1245
+  beta(T_0)                                       -87.536465
+  sum_{T > T_0} Pr[||r||^2 = T] beta(T)          -208.753238
+  eps_>=2(T_0)                                   -204.148523
+  eps                                            -176.262607   certified <= -176.26
+  fixed message, n (eps^ideal + eps)             -164.866129   certified <= -164.86
+  delta-correctness, 2 n (eps^ideal + eps)       -163.866129   certified <= -163.86
+ML-KEM-1024   (log2 unless stated otherwise)
+  eps^ideal                                      -182.961185
+  max rho_a                                      0.611325474
+  eps_0                                          -727.027108
+  P_1^(2k)                                        -93.605908
+  kappa                                          0.384548135
+  eps_1                                          -237.686374
+  theta                                                  780
+  P_2^(2k)                                       -172.881721
+  T_0                                                   1669
+  beta(T_0)                                      -101.978229
+  sum_{T > T_0} Pr[||r||^2 = T] beta(T)          -266.124762
+  eps_>=2(T_0)                                   -261.797543
+  eps                                            -237.686374   certified <= -237.68
+  fixed message, n (eps^ideal + eps)             -174.961185   certified <= -174.96
+  delta-correctness, 2 n (eps^ideal + eps)       -173.961185   certified <= -173.96
